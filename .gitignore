@@ -1,4 +1,9 @@
 .venv/
+venv/
 __pycache__/
 results/
+resultats/
 Photos/
+dataset/
+deploy.prototxt
+*.caffemodel
